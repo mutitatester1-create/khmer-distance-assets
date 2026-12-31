@@ -28556,7 +28556,7 @@ i=new A.aya(r)
 h=A.aEX().a[2]
 q=a?B.Ba:B.B9
 p=s.k3
-o=i.$3(p,16,B.lP)
+o=i.$3(p,a?16:13,B.lP)
 n=s.rx
 m=n==null
 l=i.$2(m?p:n,13)
@@ -96945,7 +96945,7 @@ return new A.av(o.a.d,new A.ev(new A.ay6(o,r.b/q,s),null),null)}}
 A.ay6.prototype={
 $2(a,b){var s,r,q=null,p=this.b,o=this.a.a.c,n=o?400:480,m=Math.min(b.b*p-3,n)
 if(!o)s=Math.max(90,m/4)
-else s=A.ax()===B.D?m*9/16+200:350
+else s=A.ax()===B.D?m*9/16+146:350
 o=A.G(a).ax.a===B.w?B.ca:B.l
 n=new A.aA(A.G(a).ax.k3,1.5,B.q,-1)
 r=this.c
